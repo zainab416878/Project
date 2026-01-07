@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>About Page</title>
+        <link rel="stylesheet" href="./style.css">
+    </head>
+    <body class="about-page">
+            <header class="header">
+                <div class="header-wrapper">
+                    <div class="logo">StudentHub</div>
+                    <div class="navs">
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="features.html">Features</a></li>
+                            <li><a href="contact.html" class="active">Contact</a></li>
+                            <li><a href="signup.html" class="dashboard-btn">Sign Up</a></li>
+                        </ul>
+                    </div>
+                    <div class="menu-btn">☰</div>
+                </div>
+            </header>
+            <section>
+                <div class="about-hero">
+                <h1>Contact Us</h1>
+                <p>Have questions? We'd love to hear from you</p>
+                </div>
+            </section>
+            <section class="contact-details">
+                <div class="con">
+                    <div class="contact-grid">
+                        <div class="contact-wrapper">
+                            <h2>Send a Message</h2>
+                            <form id="contactForm" class="contact-form" >
+                                <div class="form-each">
+                                    <label for="contactName">Name</label>
+                                    <input type="text" id="contactName" name="name" required>
+                                </div>
+                                <div class="form-each">
+                                    <label for="contactEmail">Email</label>
+                                    <input type="email" id="contactEmail" name="email" required>
+                                </div>
+                                <div class="form-each">
+                                    <label for="contactSubject">Subject</label>
+                                    <input type="text" id="contactSubject" name="subject" required>
+                                </div>
+                                <div class="form-each">
+                                    <label for="contactMessage">Message</label>
+                                    <textarea id="contactMessage" name="message" rows="5" required></textarea>
+                                </div>
+                                <button type="submit" class="btn-submit">Send Message</button>
+                            </form>
+                            <div id="formMessage" class="form-message"></div>
+                        </div>
+                        <div class="contact-info">
+                            <h2>Get in Touch</h2>
+                            <div class="info-card">
+                                <h3>📧 Email</h3>
+                                <p>support@studenthub.com</p>
+                            </div>
+                            <div class="info-card">
+                                <h3>💬 Support</h3>
+                                <p>Available 24/7 for technical assistance</p>
+                            </div>
+                            <div class="info-card">
+                                <h3>📚 Documentation</h3>
+                                <p>Check out our guide on the Features page</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+  
+            </section>
+            <section class="question">
+                <div class="question-wrapper">
+                    <h2>Frequently Asked Questions</h2>
+                    <div class="first">
+                        <h3>How is data stored?</h3>
+                        <p>All data is stored locally in your browser using localStorage. No data is sent to any server.</p>
+                    </div>
+                    <div class="first">
+                        <h3>Can I export my data?</h3>
+                        <p>Currently, data is stored in your browser. You can access it through the dashboard at any time.</p>
+
+                    </div>
+                    <div class="first">
+                        <h3>Is this mobile-friendly?</h3>
+                        <p>Yes! The dashboard is fully responsive and works great on tablets and smartphones.</p>
+                    
+                    </div>
+                    <div class="first">
+                        <h3>What browsers are supported?</h3>
+                        <p>All modern browsers including Chrome, Firefox, Safari, and Edge are fully supported.</p>
+                    </div>
+                </div>
+
+            </section>
+        <section class="footer">
+            <p>&copy;  2025 Student Management Dashboard. Built with HTML, CSS & JavaScript.</p>
+        </section>
+
+        <script src="script.js"></script>
+        <script src="contact.js"></script>
+    </body>
+</html>            

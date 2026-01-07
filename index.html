@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Student Management Dashboard</title>
+        <link rel="stylesheet" href="./style.css">
+    </head>
+    <body>
+        <section class="container">
+            <header class="header">
+                <div class="header-wrapper">
+                    <div class="logo">StudentHub</div>
+                    <div class="navs">
+                        <ul>
+                            <li><a href="index.html" class="active">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="features.html">Features</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                            <li><a href="signup.html" class="signup-btn">Sign Up</a></li>
+
+                        </ul>
+                    </div>
+                    <div class="menu-btn">☰</div>
+                </div>
+            </header>
+            <div class="hero">
+                <p class="hero-title">Student Management Dashboard</p>
+                <p class="hero-text">A centralized platform designed to simplify student record management and support smarter academic decisions.</p>
+                <a href="signup.html" class="btn1">Get Started</a>
+
+
+            </div>
+        </section>
+        <section class=" next">
+            <div class="next-wrapper">
+                <div class="box1">
+                    <p>Centralized Records</p>
+                    <p>All student data stored and managed in<br> one secure location.</p>                    
+                </div>
+                <div class="box2">
+                    <p>Performance<br> Insights</p>
+                    <p>Quickly understand academic progress <br>and trends.</p> 
+                </div>
+                <div class="box3">
+                    <p>Time Efficient</p>
+                    <p>Reduce paperwork and focus more on<br> education.</p> 
+                </div>
+            </div>
+        </section>
+        <section class="why">
+            <p>Why Choose StudentHub?</p>
+            <div class="why-wrapper">
+                <div class="con1">
+                    <p>Simple Management</p>
+                    <p>Manage student records without <br>complexity or confusion.</p>
+                </div>
+                <div class="con2">
+                    <p>Reliable Records</p>
+                    <p>Keep student information available<br> whenever you need it.</p>
+                </div>
+                <div class="con3">
+                    <p>Clear Insights</p>
+                    <p>Use performance summaries to guide <br>better decisions.</p>
+                </div>
+            </div>
+        </section>
+        <section class="purpose">
+            <p>Who Is StudentHub For?</p>
+            <div class="purpose-wrapper"> 
+                <div class="ctn1">
+                    <p>Schools</p>
+                    <p>Organize academic records efficiently.</p>
+
+                </div>
+                <div class="ctn2">
+                    <p>Teachers</p>
+                    <p>Track student progress with ease.</p>
+                </div>
+                <div class="ctn3">
+                    <p> Administrators</p>
+                    <p> Maintain accurate and structured data.</p>
+                </div>
+            </div>
+        </section>
+        <section class="gradient">
+            <p class="gradient-title">Start Managing Students Smarter </p>
+            <p class="gradient-text"> Create an account and take control of your student records today.</p>
+            <a href="signup.html"><button class="btn2">Create Account</button></a>
+        </section>
+        <section class="footer">
+            <p>&copy; 2025 StudentHub. All rights reserved.</p>
+        </section>
+        <script>
+           const menuBtn = document.querySelector(".menu-btn");
+           const navs = document.querySelector(".navs");
+
+            menuBtn.addEventListener("click", () => {
+               navs.classList.toggle("active");
+             });
+        </script>
+
+        
+
+    </body>
+</html>
